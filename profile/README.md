@@ -165,7 +165,6 @@ We are a small research lab. Thoughtful PRs, bug reports, and feature suggestion
 
 <p align="center">
   <sub>
-    © 2026 Creators AI Lab · Built with pastel dreams & caffeine ☕<br/>
-    Empowering storytellers with open AI.
+    © 2026 Creators AI Lab 
   </sub>
 </p>
